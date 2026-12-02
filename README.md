@@ -1,3 +1,4 @@
+
 # Ex No: 09 - Design and Simulation of a 3-bit Linear Feedback Shift Register (LFSR) for Pseudo-Random Test Pattern Generation Using Verilog
 
 ## Aim
@@ -133,8 +134,8 @@ endmodule
 ## Simulation Results
 
 ### Simulation Waveforms
-//Attach simulation waveform here
 
+<img width="1051" height="568" alt="Screenshot 2026-12-02 213250" src="https://github.com/user-attachments/assets/41ef3d53-6b75-42ac-9164-8c6011067817" />
 
 
 ## Results
